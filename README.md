@@ -18,7 +18,7 @@
 
 MCA graduate and **Software Engineer** focused on backend, full-stack, enterprise and AI-powered applications.
 
-I build practical software using **NestJS, Node.js, React, Next.js, PostgreSQL, REST APIs, JWT/RBAC, Docker and AI/RAG systems**.
+I build practical software using **NestJS, Node.js, React, Python, Next.js, PostgreSQL, REST APIs, JWT/RBAC, Docker and AI/RAG systems**.
 
 **Open to:** Software · Backend · Full-Stack · AI · Data · Cloud / IT roles
 
@@ -203,7 +203,7 @@ St. Aloysius College, Mangaluru · 2021–2024 · **70%**
 
 # 🎯 Current Focus
 
-`Backend Engineering` · `System Design` · `Cloud` · `Data Engineering` · `AI Engineering`
+`Backend Engineering` · `System Design` · `Full Stack` · `Data Engineering` · `AI Engineering`
 
 Building production-oriented backend, full-stack and AI applications.
 
@@ -242,6 +242,6 @@ Building production-oriented backend, full-stack and AI applications.
 
 <br>
 
-*"Build. Learn. Ship. Improve."*
+*"Learn. Build. Ship. Improve."*
 
 </div>
