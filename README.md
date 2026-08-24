@@ -1,524 +1,227 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,45:312e81,75:6d28d9,100:2563eb&height=230&section=header&text=LUKMANUL%20HAKEEM&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=34&desc=Software%20Engineer%20%7C%20Backend%20%26%20Full-Stack%20%7C%20Enterprise%20Systems%20%26%20AI&descAlignY=57&descSize=17" width="100%"/>
+# LUKMANUL HAKEEM
 
-<a href="https://readme-typing-svg.demolab.com">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=850&lines=Building+Backend+%26+Full-Stack+Applications;Designing+Enterprise+Systems+%26+REST+APIs;Building+AI-Powered+Applications+with+RAG+%26+LLMs;PostgreSQL+%7C+NestJS+%7C+React+%7C+Next.js+%7C+Docker;Open+to+Software%2C+Backend%2C+AI+%26+Data+Opportunities" alt="Typing SVG"/>
-</a>
+### Software Engineer · Backend & Full-Stack · Enterprise Systems & AI
 
-<br/>
+**India 🇮🇳 · UAE 🇦🇪 · GCC 🌍 · Open to Relocation**
 
-<img src="https://img.shields.io/badge/MCA-Computer%20Applications-6D28D9?style=for-the-badge&logo=academia&logoColor=white"/>
-<img src="https://img.shields.io/badge/Software%20Engineer-Backend%20%26%20Full--Stack-312E81?style=for-the-badge&logo=codeforces&logoColor=white"/>
-<img src="https://img.shields.io/badge/UAE%20%2F%20GCC-Open%20to%20Relocation-2563EB?style=for-the-badge&logo=googlemaps&logoColor=white"/>
-
-<br/><br/>
-
-<a href="https://github.com/luk-man-ul/Portfolio">
-<img src="https://img.shields.io/badge/Portfolio-Visit-7C3AED?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-<a href="https://github.com/luk-man-ul">
-<img src="https://img.shields.io/badge/GitHub-luk--man--ul-111827?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=luk-man-ul&style=for-the-badge&color=6D28D9&label=PROFILE+VIEWS"/>
+[![GitHub](https://img.shields.io/badge/GitHub-luk--man--ul-181717?style=for-the-badge&logo=github)](https://github.com/luk-man-ul)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-6D28D9?style=for-the-badge)](https://github.com/luk-man-ul/Portfolio)
+[![Open to Work](https://img.shields.io/badge/Open%20to-Opportunities-2563EB?style=for-the-badge)](https://github.com/luk-man-ul)
 
 </div>
 
 ---
 
-# 👋 About Me
+## 👋 About Me
 
-I am an **MCA graduate and Software Engineer** focused on building backend, full-stack, enterprise, and AI-powered applications.
+MCA graduate and **Software Engineer** focused on building backend, full-stack, enterprise, and AI-powered applications.
 
-My strongest experience is in **backend engineering and business application development**, with hands-on work across **NestJS, Node.js, React, Next.js, PostgreSQL, REST APIs, authentication, RBAC, Docker, and Nginx**.
+Experienced with **NestJS, Node.js, React, Next.js, PostgreSQL, REST APIs, JWT/RBAC, Docker and AI/RAG systems**.
 
-I have built a custom **ERP platform for an IT startup** covering project management, employee management, attendance, finance, role-based workflows, real-time communication, notifications, and geo-based check-in/check-out.
+I enjoy turning business requirements into practical software — from database design and APIs to authentication, deployment and real-time features.
 
-I also build **AI-enabled systems**, including an enterprise knowledge platform using **RAG, semantic search, embeddings, Google Gemini, pgvector, streaming AI responses, and citation-aware conversations**.
+**Open to:** Software Engineer · Backend Engineer · Full-Stack Engineer · AI Engineer · Data Engineer · Cloud / IT Roles
 
-I enjoy taking a business requirement and turning it into a working system — from database design and backend APIs to frontend interfaces, authentication, deployment, and troubleshooting.
-
-### What I Bring
-
-* Backend and REST API development
-* Enterprise and ERP application development
-* Relational database design
-* Authentication, authorization and RBAC
-* Full-stack web application development
-* AI / RAG application development
-* Application debugging and troubleshooting
-* Docker-based deployment and production setup
-* Business workflow implementation
-
-### Open To
-
-**Software Engineer · Backend Engineer · Full-Stack Engineer · AI Engineer · Data Engineer · Enterprise Application / Application Support**
-
-**Open to UAE / GCC relocation and full-time opportunities.**
+**Location:** India · UAE · GCC  
+**Relocation:** Open
 
 ---
 
-# 🧰 Tech Stack
+## 🛠️ Tech Stack
 
-### Languages
+**Languages**
 
-<p>
-<img src="https://skillicons.dev/icons?i=ts,js,python,java,php&theme=dark"/>
-</p>
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
 
-### Frontend
+**Frontend**
 
-<p>
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css&theme=dark"/>
-</p>
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js)
+![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
-### Backend & APIs
+**Backend & Databases**
 
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,django,fastapi&theme=dark"/>
-</p>
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
 
-### Databases & Data
+**AI / Data**
 
-<p>
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb&theme=dark"/>
-</p>
+`RAG` `LLM Integration` `Semantic Search` `Embeddings` `pgvector` `Google Gemini` `LangChain` `OpenCV` `Pandas` `NumPy`
 
-`PostgreSQL` · `pgvector` · `Prisma ORM` · `SQL`
+**DevOps & Tools**
 
-### AI / ML
-
-`RAG` · `LLM Integration` · `Semantic Search` · `Embeddings` · `Vector Search` · `Google Gemini` · `LangChain` · `OpenCV` · `NumPy` · `Pandas`
-
-### Cloud, DevOps & Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=docker,nginx,azure,vercel,git,github,linux&theme=dark"/>
-</p>
-
-`Render` · `Neon` · `Supabase` · `Postman` · `Power BI`
-
----
-
-# 🤖 AI / Data Engineering
-
-My AI work is focused on **building useful AI systems rather than isolated model experiments**.
-
-| Area                  | Experience                                           |
-| --------------------- | ---------------------------------------------------- |
-| **Generative AI**     | LLM integration and AI-powered application workflows |
-| **RAG**               | Retrieval-Augmented Generation pipelines             |
-| **Semantic Search**   | Embeddings, vector retrieval and knowledge search    |
-| **Vector Databases**  | PostgreSQL + pgvector                                |
-| **LLM Integration**   | Google Gemini                                        |
-| **AI Conversations**  | Streaming responses and citation-aware conversations |
-| **Computer Vision**   | OpenCV-based object detection and image processing   |
-| **Data Applications** | PostgreSQL, structured business data and reporting   |
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 
 ---
 
 # 🚀 Featured Projects
 
-## 🧠 EnterpriseIQ — AI-Powered Enterprise Knowledge Platform
+### 🧠 [EnterpriseIQ](https://github.com/luk-man-ul/EnterpriseIQ)
 
-<details>
-<summary><b>View Project Details</b></summary>
+**AI-Powered Enterprise Knowledge Platform**
 
-<br/>
+`Next.js` `NestJS` `PostgreSQL` `pgvector` `Prisma` `Gemini` `RAG` `Docker`
 
-An enterprise AI knowledge platform designed around **document ingestion, semantic search and AI-powered information retrieval**.
-
-### Key Engineering Areas
-
-* Retrieval-Augmented Generation (RAG)
-* Document ingestion and processing
-* Embedding generation
-* Vector search with pgvector
-* Semantic search
-* Google Gemini integration
-* Streaming AI conversations
-* Citation-aware responses
-* JWT authentication
-* Role-Based Access Control
-* REST APIs
-* Production-oriented deployment
-
-| Area               | Implementation               |
-| ------------------ | ---------------------------- |
-| **Frontend**       | Next.js                      |
-| **Backend**        | NestJS                       |
-| **Database**       | PostgreSQL + pgvector        |
-| **ORM**            | Prisma                       |
-| **AI**             | Google Gemini                |
-| **Architecture**   | RAG + Vector Search          |
-| **Authentication** | JWT                          |
-| **Authorization**  | RBAC                         |
-| **AI Responses**   | Streaming                    |
-| **Deployment**     | Docker, Vercel, Render, Neon |
-
-EnterpriseIQ demonstrates my interest in combining **backend engineering, databases and AI into practical enterprise software**.
-
-</details>
+- RAG-based enterprise knowledge platform with document ingestion and semantic search.
+- Vector search using **pgvector** and AI responses using **Google Gemini**.
+- JWT authentication, RBAC, streaming AI chat and citation-aware responses.
+- Deployed using Docker, Vercel, Render and Neon.
 
 ---
 
-## 🏢 EPMS — Enterprise Project & Workforce Management Platform
+### 🏢 EPMS — Enterprise Project & Workforce Management
 
-<details>
-<summary><b>View Project Details</b></summary>
+[![Frontend](https://img.shields.io/badge/Frontend-React%20%2B%20TypeScript-61DAFB?style=flat-square&logo=react&logoColor=black)](https://github.com/luk-man-ul/EPMS_Frontend)
+[![Backend](https://img.shields.io/badge/Backend-NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)](https://github.com/luk-man-ul/EPMS_Backend)
 
-<br/>
+`React` `TypeScript` `NestJS` `PostgreSQL` `JWT` `WebSockets`
 
-A custom ERP platform developed for an IT startup to centralize **projects, tasks, employees, attendance and finance** within a single business system.
-
-### Core Capabilities
-
-* Project and task management
-* Employee management
-* Attendance management
-* Finance workflows
-* Geo-based check-in / check-out
-* Role-Based Access Control
-* Admin / Lead / Staff workflows
-* JWT authentication
-* Refresh-token authentication
-* Authorization
-* Real-time team chat
-* Real-time notifications
-* REST APIs
-* WebSocket communication
-
-| Area               | Implementation                                                                                                  |
-| ------------------ | --------------------------------------------------------------------------------------------------------------- |
-| **Frontend**       | React + TypeScript                                                                                              |
-| **Backend**        | NestJS                                                                                                          |
-| **Database**       | PostgreSQL                                                                                                      |
-| **ORM**            | Prisma                                                                                                          |
-| **Authentication** | JWT + Refresh Tokens                                                                                            |
-| **Authorization**  | RBAC                                                                                                            |
-| **Real-Time**      | WebSockets                                                                                                      |
-| **Deployment**     | Docker + Nginx                                                                                                  |
-| **Repositories**   | [Frontend](https://github.com/luk-man-ul/EPMS_Frontend) · [Backend](https://github.com/luk-man-ul/EPMS_Backend) |
-
-The project demonstrates experience building **multi-user enterprise workflows, secure APIs, database-driven systems and real-time application features**.
-
-</details>
+- Custom ERP platform for **projects, tasks, employees, attendance and finance**.
+- RBAC for **Admin, Lead and Staff**.
+- JWT + refresh-token authentication and authorization.
+- Geo-based check-in/check-out.
+- Real-time chat and notifications using WebSockets.
+- Docker/Nginx deployment.
 
 ---
 
-## 🛍️ BySaaf Perfumes — Full-Stack E-Commerce Platform
+### 🛍️ [BySaaf Perfumes](https://github.com/luk-man-ul/BYSAAF)
 
-<details>
-<summary><b>View Project Details</b></summary>
+**Full-Stack E-Commerce Platform**
 
-<br/>
+`Next.js` `TypeScript` `PostgreSQL` `Prisma` `REST APIs`
 
-A full-stack e-commerce platform developed for a luxury fragrance business, supporting the complete customer and administrative workflow.
-
-### Core Capabilities
-
-* Product browsing
-* Shopping cart
-* Checkout
-* Orders
-* Inventory
-* Customer workflows
-* Authentication
-* Administrative operations
-* REST APIs
-* Database-driven business logic
-
-| Area             | Implementation |
-| ---------------- | -------------- |
-| **Framework**    | Next.js 15     |
-| **Language**     | TypeScript     |
-| **Database**     | PostgreSQL     |
-| **ORM**          | Prisma         |
-| **APIs**         | REST           |
-| **Deployment**   | Vercel         |
-| **Architecture** | Full-Stack     |
-
-The project represents hands-on experience developing a **real business-oriented product rather than a tutorial application**.
-
-</details>
+- E-commerce platform for product browsing, cart, checkout and orders.
+- Inventory, customer and administrative workflows.
+- Authentication and secure backend services.
+- Production-oriented deployment and database security.
 
 ---
 
-## 🧵 Star Stitcher — Digital Tailoring & Business Platform
+### ♻️ [SmartBin](https://github.com/luk-man-ul/SmartBin_frontend)
 
-<details>
-<summary><b>View Project Details</b></summary>
+**AI-Assisted Bottle Retrieval System**
 
-<br/>
+`Python` `OpenCV` `React` `Node.js` `MongoDB`
 
-A full-stack tailoring management platform designed around booking, order management, measurements, digital designs and business workflows.
-
-### Key Features
-
-* Online booking
-* Order tracking
-* Customer management
-* Measurements
-* Digital design management
-* Admin dashboards
-* RBAC
-* Authentication
-* REST APIs
-* Location services
-* Customer support functionality
-
-| Area                    | Implementation  |
-| ----------------------- | --------------- |
-| **Frontend**            | Next.js         |
-| **Backend**             | NestJS          |
-| **Database / Platform** | Supabase        |
-| **Styling**             | Tailwind CSS    |
-| **Authentication**      | JWT / Supabase  |
-| **Deployment**          | Vercel / Render |
-
-</details>
+- Computer-vision system for recyclable bottle detection and classification.
+- OpenCV-based image processing and object detection.
+- Integrated AI processing with backend services and web interface.
 
 ---
 
-## ♻️ SmartBin — AI-Assisted Bottle Retrieval System
+### 🧵 [STAR](https://github.com/luk-man-ul/STAR)
 
-<details>
-<summary><b>View Project Details</b></summary>
+**Digital Tailoring & Business Management Platform**
 
-<br/>
+`Next.js` `Supabase` `Tailwind CSS`
 
-An AI-assisted waste segregation system using computer vision to identify recyclable bottles and integrate the detection pipeline with a web application.
-
-### Key Engineering Areas
-
-* Computer vision
-* OpenCV image processing
-* Recyclable bottle detection
-* Classification
-* Automated retrieval workflow
-* Backend integration
-* Database operations
-* Monitoring dashboard
-
-| Area            | Implementation                |
-| --------------- | ----------------------------- |
-| **AI / CV**     | Python + OpenCV               |
-| **Frontend**    | React                         |
-| **Backend**     | Node.js                       |
-| **Database**    | MongoDB                       |
-| **Application** | AI-assisted waste segregation |
-
-</details>
+- Booking, order tracking, measurements and digital design workflows.
+- Authentication, RBAC and responsive dashboards.
+- Customer and business management features.
 
 ---
 
 # 💼 Experience
 
-## AltezzAI LLP — NestJS Development Intern
+<details>
+<summary><b>AltezzAI LLP — NestJS Development Intern · 2026</b></summary>
 
-**2026 · Kerala, India**
+<br>
 
-Worked on enterprise application development with a focus on backend services, ERP workflows and application deployment.
+- Worked on an enterprise **ERP platform** for project, employee and finance management.
+- Developed **15+ REST APIs** and backend services using NestJS.
+- Worked with PostgreSQL, JWT authentication and RBAC.
+- Built dashboards and reporting functionality.
+- Assisted with Docker, Nginx, deployment and troubleshooting.
 
-### Engineering Scope
+**Stack:** `React` `TypeScript` `NestJS` `PostgreSQL` `JWT` `Docker` `Nginx`
 
-* Developed and maintained a custom ERP platform for project, employee and finance management.
-* Designed and implemented **15+ REST API endpoints** using NestJS.
-* Worked with PostgreSQL for business data, relationships and application workflows.
-* Implemented JWT authentication and RBAC.
-* Built responsive dashboards and reporting functionality.
-* Assisted with application troubleshooting and debugging.
-* Worked with Docker and Nginx for deployment and production environment setup.
+</details>
 
-**Technologies:** `React` `TypeScript` `NestJS` `PostgreSQL` `JWT` `Docker` `Nginx`
+<details>
+<summary><b>Zephyr Private Limited — Full-Stack Development Intern · 2024</b></summary>
 
----
+<br>
 
-## Zephyr Private Limited — Full-Stack Development Intern
+- Assisted in developing and maintaining web applications.
+- Worked with React, Node.js, Django, MySQL and MongoDB.
+- Contributed to API integration, testing, debugging and UI improvements.
+- Used Git, Postman and database tools during development.
 
-**2024 · Mangalore, India**
-
-Worked across frontend and backend components of business web applications.
-
-### Engineering Scope
-
-* Assisted with application development and maintenance.
-* Contributed to feature implementation and API integration.
-* Worked with MySQL and MongoDB.
-* Performed API testing and application debugging.
-* Assisted with database operations and workflow testing.
-* Collaborated with developers during feature development and troubleshooting.
-
-**Technologies:** `Django` `PHP` `Node.js` `React` `MySQL` `MongoDB`
+</details>
 
 ---
 
 # 🎓 Education
 
-### Master of Computer Applications — MCA
+**Master of Computer Applications (MCA)**  
+Department of IT, Kannur University · 2024–2026 · **82%**
 
-**Department of Information Technology, Kannur University**
-2024 – 2026 · **82%**
-
-### Bachelor of Computer Applications — BCA
-
-**St. Aloysius College, Mangaluru**
-2021 – 2024 · **70%**
+**Bachelor of Computer Applications (BCA)**  
+St. Aloysius College, Mangaluru · 2021–2024 · **70%**
 
 ---
 
-# 📜 Certifications & Learning
+# 📜 Certifications & Courses
 
-### Current Professional Development
+<details>
+<summary><b>View Certifications & Courses</b></summary>
 
-* Microsoft Azure / Data Engineering
-* Database Engineering
-* Cloud Computing
-* AI & Generative AI
-* Backend Architecture
-* Application Security
-* Cybersecurity Fundamentals
+<br>
 
-### Courses / Certifications
+- **Microsoft Azure for Data Engineering**
+- **Cisco — Introduction to Cybersecurity**
 
-* Microsoft Azure for Data Engineering
-* Cisco — Introduction to Cybersecurity
-
----
-
-# 📊 GitHub Analytics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=luk-man-ul&show_icons=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=C9D1D9" height="180"/>
-
-<img src="https://streak-stats.demolab.com?user=luk-man-ul&theme=tokyonight&hide_border=true&background=0D1117&ring=7C3AED&fire=A78BFA&currStreakLabel=A78BFA" height="180"/>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=luk-man-ul&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9&langs_count=8" height="180"/>
-
-</div>
-
----
-
-# 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=luk-man-ul&theme=discord&no-frame=true&no-bg=true&margin-w=8&column=7" width="95%"/>
-
-</div>
-
----
-
-# 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=luk-man-ul&bg_color=0D1117&color=A78BFA&line=7C3AED&point=C4B5FD&area=true&hide_border=true" width="100%"/>
-
-</div>
-
----
-
-# 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/luk-man-ul/luk-man-ul/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation"/>
-
-</div>
+</details>
 
 ---
 
 # 🎯 Current Focus
 
-```yaml
-profile:
-  role: Software Engineer
-  specialization:
-    - Backend Engineering
-    - Full-Stack Development
-    - Enterprise Applications
-    - AI-Powered Applications
+`Backend Engineering` · `System Design` · `PostgreSQL` · `Cloud` · `Data Engineering` · `AI Engineering`
 
-learning:
-  - Cloud Engineering
-  - Azure
-  - Data Engineering
-  - AI Engineering
-  - Database Engineering
-  - Cybersecurity Fundamentals
-
-building:
-  - WIMB
-  - Backend Systems
-  - Full-Stack Applications
-  - AI-Enabled Products
-
-strengthening:
-  - System Design
-  - Scalable Backend Architecture
-  - PostgreSQL
-  - REST APIs
-  - Cloud Deployment
-
-open_to:
-  - Software Engineer
-  - Backend Engineer
-  - Full-Stack Engineer
-  - AI Engineer
-  - Data Engineer
-  - Enterprise Application Support
-  - UAE / GCC Opportunities
-```
+Currently building and exploring **production-oriented backend, full-stack and AI applications**.
 
 ---
 
 # 🌍 Open to Opportunities
 
-I am currently interested in **full-time software engineering opportunities**, particularly roles involving:
+**Locations**
 
-`Backend Engineering` · `Full-Stack Development` · `Enterprise Applications` · `AI Engineering` · `Data Engineering` · `Cloud`
+🇮🇳 India  
+🇦🇪 UAE  
+🌍 GCC
 
-**Location:** Kerala, India
-**Relocation:** UAE / GCC
-**Employment:** Full-Time / Permanent
+**Roles**
+
+`Software Engineer` · `Backend Engineer` · `Full-Stack Engineer` · `AI Engineer` · `Data Engineer` · `Cloud / IT Engineer`
+
+**Open to relocation.**
 
 ---
 
-# 🤝 Connect With Me
-
 <div align="center">
 
-<a href="https://github.com/luk-man-ul">
-<img src="https://img.shields.io/badge/GitHub-luk--man--ul-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+### Let's Build Something Useful.
 
-<a href="https://github.com/luk-man-ul/Portfolio">
-<img src="https://img.shields.io/badge/Portfolio-Visit-6D28D9?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
+[![GitHub](https://img.shields.io/badge/GitHub-luk--man--ul-181717?style=for-the-badge&logo=github)](https://github.com/luk-man-ul)
+[![Portfolio](https://img.shields.io/badge/Portfolio-6D28D9?style=for-the-badge)](https://github.com/luk-man-ul/Portfolio)
 
-<a href="mailto:lukumanul.haqim@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-2563EB?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+<br><br>
+
+*"Build. Learn. Ship. Improve."*
 
 </div>
-
-<br/>
-
-<div align="center">
-
-**Building practical software systems at the intersection of backend engineering, enterprise applications, data and AI.**
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,45:312e81,75:6d28d9,100:2563eb&height=120&section=footer" width="100%"/>
