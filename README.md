@@ -155,7 +155,7 @@ Custom ERP platform for an IT startup covering:
 
 <br>
 
-- Developed **15+ REST APIs** for an enterprise ERP platform.
+- Developed **35+ REST APIs** for an enterprise ERP platform.
 - Worked with NestJS, PostgreSQL, JWT and RBAC.
 - Built dashboards and reporting functionality.
 - Worked with Docker, Nginx and deployment.
